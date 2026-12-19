@@ -1,0 +1,5 @@
+*.jsonl
+__pycache__/
+Sysmon.zip
+Sysmon/
+sysmonconfig.xml
